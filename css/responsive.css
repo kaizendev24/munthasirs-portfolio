@@ -1,0 +1,51 @@
+@media only screen and (max-width: 576px) {
+
+    /*----- Navigation Bar -----*/
+    .container {
+        margin: 0 auto;
+        padding: 0 20px;
+    }
+
+    .nav-links {
+        display: none;
+    }
+
+    .nev-btn {
+        gap: 10px !important;
+    }
+
+    /*----- Home Page -----*/
+    .photo {
+        display: none;
+    }
+
+    .ab-title {
+        padding-top: 100px !important;
+        transform: translateY(0) !important;
+    }
+
+    h2 {
+        font-size: 2.3rem !important;
+    }
+
+    /*----- Home Page Cards and Services Section -----*/
+    
+    .home-card,
+    .services-grid,
+    .Project-grid {
+        max-width: 100% !important;
+        margin: 0 auto !important;
+        display: grid !important;
+        grid-template-columns: 1fr !important;
+        gap: 32px !important;
+        padding: 32px 20px !important;
+    }
+
+    .h-box,
+    .service-card,
+    .Project-item {
+        max-width: 100% !important;
+        margin: 0 auto !important;
+        text-align: center !important;
+    }
+}
